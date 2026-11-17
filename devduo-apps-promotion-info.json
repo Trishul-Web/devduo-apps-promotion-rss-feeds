@@ -1,6 +1,6 @@
 {
   "top_apps": [
-    "train_driver_india","metro_driver_india","rail_junction","indian_station_master","indian_rail_shunter","american_rail_empire","discipline_forge","devduo_ide","web_to_pdf","safekeep_vault","safekey_password_manager","resumate_ai","devduo_pdf_editor","devduo_pdf_scanner"
+    "train_driver_india","metro_driver_india","local_train_india","rail_junction","indian_station_master","indian_rail_shunter","american_rail_empire","discipline_forge","devduo_ide","web_to_pdf","safekeep_vault","safekey_password_manager","resumate_ai","devduo_pdf_editor","devduo_pdf_scanner"
   ],
   "all_apps": [
       {
@@ -519,6 +519,28 @@
             "https://play-lh.googleusercontent.com/LlnOoxZkWaTemnHjU848dkCBZQQW1SZqWp5jM3ENrPWO3p_27xZz0Z3wwrA1yWwjXsaJ6WyFIvUTMm0ig_hcsA=w526-h296-rw",
             "https://play-lh.googleusercontent.com/mqVcgzQpzcCplO3R284fTILMcjvEEjf028qeZKsB2Ej0JYwirN-cIS-_h9HkGo42_2nhlBE0aQcLSbQnjsLU=w526-h296-rw",
             "https://play-lh.googleusercontent.com/eM4UpM1rN_m1thZCGjTJnLcfSPsIUsLCXoGftin1iwYHh9Gt0aalWY3byExgT9rWv5k7Za7b5kpPdq5ahjJ8Phc=w526-h296-rw"
+          ]
+        },
+        {
+          "id": "local_train_india",
+          "title": "Local Train India",
+          "description": "Take the controls of a jam-packed suburban train in Local Train India, the Indian train driving game where every station, signal and second counts. Start with the Mumbai local, then drive 11 real lines across 7 Indian cities with real station names. Read the signals, make a perfect stop, hear announcements in your own language, or build your own line in Line Studio and share it with friends.",
+          "icon_url": "https://play-lh.googleusercontent.com/YeLFjYp4wwJ-YjTu_r6sy48xisWvD5VBClsRELSCWLiHiKHymxKfK7kp-6ocjmO159SU7TEumT8uaHOJSxUg=w240-h480-rw",
+          "play_store_url": "https://play.google.com/store/apps/details?id=com.devduo.local_train_india",
+          "app_store_url": "",
+          "mac_store_url": "",
+          "windows_store_url": "",
+          "website_url": "https://play.google.com/store/apps/details?id=com.devduo.local_train_india",
+          "filter_category": "Games",
+          "feature_images": [
+            "https://play-lh.googleusercontent.com/g-JeIiu1hjrOZiX3WI_Dz1nfXR8cTkojLjsDB0HT1v6I1tJ7pcYPfJMkbYTxhDwwRMCQvGCFPVWbehkx1ACJ=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/86kKAZkOCOpD5r801LtZ6VsKMBSNb2MPdraxnwwSC53dHjISHEm9gGRUA3N6ydmghvgSWWfCvQj0_0JtFAqY=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/_cE1exooNB4n1v7kL9RRulRIx0kQgclqh-CTQlhSXlBIXy8s27QdL7CicE-DtELkLdyIWgjYMBQOL6a30NjJ=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/lJ19qt-TV4i_nB4ALR1h9WQTcBrMZgeHjNIeCCBg2vBYLJx9cx4DOEQ9rh3eoLikKfnXyK0WwBsYraZe1d4How=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/LOeLCrttKDz8OY_gU7-SvXuYa5ukEglNwSYeeTXz9fwErZ3a8cAFOO2UiCqXomz--gyodBHPHHFQS3npJbr64Q=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/XKIWH6s_3bO35JYPe4oFz3UY4w2McPHYKCNVdvYCMlNAbv4YUZxcUhtKtdRSlaeynMrFMJKQOaFRDaNAihjd9w=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/BSqXIOVL8QFHdyUMnluGsf51zIR6EzGkXoGiFDI1XBnO4PAcgA1cxgHDkvIqYuvnpsoOYoUaP55ar2fx1hY1UA=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/CeoADRMuy5iUNi5Lpz5C_R3o8Q1ujYADce5QB_fLrYydxOAw5e8Gi7_gfMUlIDwV6z3UxHALj9BH15ysv9akJqc=w526-h296-rw"
           ]
         }
     ]
