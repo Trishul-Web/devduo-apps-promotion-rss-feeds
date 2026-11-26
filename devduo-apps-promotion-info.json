@@ -1,6 +1,6 @@
 {
   "top_apps": [
-    "train_driver_india","metro_driver_india","local_train_india","rail_junction","indian_station_master","indian_rail_shunter","american_rail_empire","discipline_forge","devduo_ide","web_to_pdf","safekeep_vault","safekey_password_manager","resumate_ai","devduo_pdf_editor","devduo_pdf_scanner"
+    "train_driver_india","metro_driver_india","local_train_india","rail_maintenance_india","rail_junction","indian_station_master","indian_rail_shunter","american_rail_empire","discipline_forge","devduo_ide","web_to_pdf","safekeep_vault","safekey_password_manager","resumate_ai","devduo_pdf_editor","devduo_pdf_scanner"
   ],
   "all_apps": [
       {
@@ -540,9 +540,30 @@
             "https://play-lh.googleusercontent.com/LOeLCrttKDz8OY_gU7-SvXuYa5ukEglNwSYeeTXz9fwErZ3a8cAFOO2UiCqXomz--gyodBHPHHFQS3npJbr64Q=w526-h296-rw",
             "https://play-lh.googleusercontent.com/XKIWH6s_3bO35JYPe4oFz3UY4w2McPHYKCNVdvYCMlNAbv4YUZxcUhtKtdRSlaeynMrFMJKQOaFRDaNAihjd9w=w526-h296-rw",
             "https://play-lh.googleusercontent.com/BSqXIOVL8QFHdyUMnluGsf51zIR6EzGkXoGiFDI1XBnO4PAcgA1cxgHDkvIqYuvnpsoOYoUaP55ar2fx1hY1UA=w526-h296-rw",
-            "https://play-lh.googleusercontent.com/CeoADRMuy5iUNi5Lpz5C_R3o8Q1ujYADce5QB_fLrYydxOAw5e8Gi7_gfMUlIDwV6z3UxHALj9BH15ysv9akJqc=w526-h296-rw"
+                        "https://play-lh.googleusercontent.com/CeoADRMuy5iUNi5Lpz5C_R3o8Q1ujYADce5QB_fLrYydxOAw5e8Gi7_gfMUlIDwV6z3UxHALj9BH15ysv9akJqc=w526-h296-rw"
+          ]
+        },
+        {
+          "id": "rail_maintenance_india",
+          "title": "Rail Maintenance India",
+          "description": "Take charge of a track machine depot in Rail Maintenance India, the railway track maintenance game where you keep the line safe for every train. Drive heavy track machines to the work site, follow the signals and do 11 kinds of real work: track laying, ballast cleaning, rail grinding, overhead wire repair, derailment rescue and more. Then bring your machine safely home. You get 15+ track machines, an endless work path, day, night, rain and fog, and a depot you can name yourself.",
+          "icon_url": "https://play-lh.googleusercontent.com/WmGJ8JD5ipL3KG_HfiefMkT1Sk0AzbP0pGPGB1F9zrBSBeKnQcukm4eok4DHJTQzniX63dfiSzes1KP9le4Q=w240-h480-rw",
+          "play_store_url": "https://play.google.com/store/apps/details?id=com.devduo.railway_maintenance_india",
+          "app_store_url": "",
+          "mac_store_url": "",
+          "windows_store_url": "",
+          "website_url": "https://play.google.com/store/apps/details?id=com.devduo.railway_maintenance_india",
+          "filter_category": "Games",
+          "feature_images": [
+            "https://play-lh.googleusercontent.com/R_avJ66Z8u9IKxpZSKT7WdNEzbYGPqvDCAxlTPaLrtdwwgPSAiciLYyR5obaa3ptgihGdEnJUOCumAnmwR4AIg=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/sH-iUhes2E25AKqwwQjsOsZpxh3eco9ZNd--KyqaQRjGBvDZ0ywWUduKlXafDot2nDbFbHHFYfpkBKAGvYtZHQ=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/vNy3NXb4XtQ6i0Vgo6smOt87DAsZ6aVc8SDQUmmctcy_mzctziXoVs00hN5sJR-9xIhqdAwLuXxOobGb1LnyoA=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/RWY32RFu8GsZfacf-F13m6ajOXZDAzK9D-15-oAIoQpUrhRJrwQn9umErcrCGlAmDm6pbw-JxJmGAy1PVzaJ=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/U-TRT-__ZOG4nleA-_70AYJQ9MM3On9VJhD7g6dEv_PNort0IvkybQBwsZ_1tCutm7itLXvV_v67TYZqVWPVzdY=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/JZFtx4gHn2tsVtt5TMI94tDl9H3_wAHzaQnglm1SQjtS_8TU3zPXNcd6f2m3f2K8AqmzCgycljCegJPsZvYXMQ=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/4PEsgNGzqo4Pr19xV71q--3JVnkl8ahLvQmRhZPjL2ZWcDKAVt1y_koDaqThBLoVJYuWrfV-kytjWcqRGhhqmfM=w526-h296-rw",
+            "https://play-lh.googleusercontent.com/_xu5_Egb5e4IpZ6DpYIEkjt837pC39Petmcwz708zagRv3K4AX32d3JCRV6P-sq9T45sYmd148Ws3wZreNxpPw=w526-h296-rw"
           ]
         }
     ]
 }
-
