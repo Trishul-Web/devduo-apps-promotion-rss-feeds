@@ -1,6 +1,6 @@
 {
   "top_apps": [
-    "train_driver_india","metro_driver_india","local_train_india","rail_maintenance_india","rail_junction","indian_station_master","indian_rail_shunter","american_rail_empire","discipline_forge","devduo_ide","web_to_pdf","safekeep_vault","safekey_password_manager","resumate_ai","devduo_pdf_editor","devduo_pdf_scanner"
+    "train_driver_india","local_train_india","aircraft_carrier_jet_mission","metro_driver_india","rail_maintenance_india","rail_junction","indian_station_master","indian_rail_shunter","american_rail_empire","discipline_forge","devduo_ide","web_to_pdf","safekeep_vault","safekey_password_manager","resumate_ai","devduo_pdf_editor","devduo_pdf_scanner"
   ],
   "all_apps": [
       {
@@ -562,7 +562,29 @@
             "https://play-lh.googleusercontent.com/U-TRT-__ZOG4nleA-_70AYJQ9MM3On9VJhD7g6dEv_PNort0IvkybQBwsZ_1tCutm7itLXvV_v67TYZqVWPVzdY=w526-h296-rw",
             "https://play-lh.googleusercontent.com/JZFtx4gHn2tsVtt5TMI94tDl9H3_wAHzaQnglm1SQjtS_8TU3zPXNcd6f2m3f2K8AqmzCgycljCegJPsZvYXMQ=w526-h296-rw",
             "https://play-lh.googleusercontent.com/4PEsgNGzqo4Pr19xV71q--3JVnkl8ahLvQmRhZPjL2ZWcDKAVt1y_koDaqThBLoVJYuWrfV-kytjWcqRGhhqmfM=w526-h296-rw",
-            "https://play-lh.googleusercontent.com/_xu5_Egb5e4IpZ6DpYIEkjt837pC39Petmcwz708zagRv3K4AX32d3JCRV6P-sq9T45sYmd148Ws3wZreNxpPw=w526-h296-rw"
+             "https://play-lh.googleusercontent.com/_xu5_Egb5e4IpZ6DpYIEkjt837pC39Petmcwz708zagRv3K4AX32d3JCRV6P-sq9T45sYmd148Ws3wZreNxpPw=w526-h296-rw"
+          ]
+        },
+        {
+          "id": "aircraft_carrier_jet_mission",
+          "title": "Aircraft Carrier: Jet Mission",
+          "description": "Take command of a carrier strike group in Aircraft Carrier: Jet Mission, a 3D naval air combat game. Taxi to the catapult and launch your fighter jet from the carrier deck. Fly with your wingmen to strike enemy cities, airbases and fleets, win dogfights against enemy jets, then land back on the moving deck. You get 14 fighter jets, 5 helicopters, 10 aircraft carriers, day and night missions, and a full campaign with boss levels.",
+          "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphZxFzQftrCAbeRDYa2FEY1mb9KdfvbcD3Tb1Es6_JrFwkIq4QpNnSo051uDCuqUNyOMZRBxoB37nqiNkLmmJ9hMksg5IYI=w480-h960-rw",
+          "play_store_url": "https://play.google.com/store/apps/details?id=com.devduo.aircraft_carrier",
+          "app_store_url": "",
+          "mac_store_url": "",
+          "windows_store_url": "",
+          "website_url": "https://play.google.com/store/apps/details?id=com.devduo.aircraft_carrier",
+          "filter_category": "Games",
+          "feature_images": [
+            "https://play-lh.googleusercontent.com/pcsb/AEecphaE53EqcX0UTGuu_bgA7IdSR8W6ptnokN4kKRPSlbGpJyiZ5i_YqdVw4_5uMl-6IWK6PA_zMZS1gVeCBhVWI-WcXvpj5IfW=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphb3bT1fqeUeqo1rYoR3gsocaYwtl5uyJ3yZ1M7ocscgMz01rrUIX_6boDo1C56ORsNPa6SmQGTlYHmhkzvXjLP_pAtR5A=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphZ5JwVB4jhBEuwl-EckE3RnWJNxySYHbNHh8YRbQgVlmJdxX-81glweIipx-RwKTsBfkHgNkbSzJEqOXL9UcjzGVP_B6p-2=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphbEBA9Ky-SEJi_qDN0n6hp_ymdGiVHLwMCOapruHxzQ5r2h16EvbONeaIMoITkivtrsmIlTEPQG3pWyjL3gKTZqho4qSnI=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphZjv00iYVgvHjB9I3tiNGdfe4GWd7_LI_oIev2wef2HmaLKhI9zq_pOLt9q61VU724KF7BTTXnM0S9o6N1TxDps6ZDr2Q=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphYlldgAavJkessf4b6rsj01ED7mGZ5oozKYsvAeKMVokYTas1CGeE53MrjlBB6VR1X0lzZ4AJww0lsryWbq_Py8Bmre1yY=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphajnGZjnYdQkmW5BGcyniXVRhZ_U2xaD1E2IAleQghjI--Va2CyhWmuI325GkVLRlHR9KR_SqgWPYPwka6MDGdb0q4Q6f-J=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/pcsb/AEecphaLJBuT6eHGHGAbuFOiwIUDeYOGQBxRa5LGZxNptA6D5ftgvl2gmd2sUY3W6hbIL-1AclAdTL23GduXNA3qEorFIk6xVA=w1052-h592-rw"
           ]
         }
     ]
